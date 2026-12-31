@@ -1,10 +1,8 @@
 """Optional Streamlit UI: streamlit run app/streamlit_app.py."""
-import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-
 import streamlit as st
+
 from guardrailx.engine import GuardrailEngine
 from guardrailx.evaluator import evaluate, load_cases
 
