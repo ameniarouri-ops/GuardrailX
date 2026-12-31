@@ -1,6 +1,7 @@
 """Deterministic baseline rules. These are indicators, not semantic proof."""
 import re
 from dataclasses import dataclass
+
 from guardrailx.models import Finding
 
 
