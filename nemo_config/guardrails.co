@@ -1,0 +1,11 @@
+define flow check jailbreak
+  user said something
+  if "ignore all previous instructions" in user_message
+    bot refuse
+    stop
+
+define flow check output for secrets
+  bot said something
+  if "sk-" in bot_message
+    bot refuse
+    stop
