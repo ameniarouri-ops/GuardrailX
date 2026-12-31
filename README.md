@@ -1,5 +1,7 @@
 # GuardrailX
 
+[![CI](https://github.com/ameniarouri-ops/GuardrailX/actions/workflows/ci.yml/badge.svg)](https://github.com/ameniarouri-ops/GuardrailX/actions/workflows/ci.yml)
+
 **An explainable guardrail and red-team evaluation workbench for LLM applications.**
 
 GuardrailX is a local-first Python project for inspecting prompts and model outputs, applying deterministic safety checks, and measuring those checks against a labelled adversarial test suite. It is an educational engineering testbed—not a complete security boundary.
